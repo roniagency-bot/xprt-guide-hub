@@ -782,7 +782,7 @@ body.modal-open{overflow:hidden}
         <button type="button" data-setlang="en" aria-pressed="true" lang="en">English</button>
         <button type="button" data-setlang="es" aria-pressed="false" lang="es">Español</button>
       </div>
-      <p class="foot__privacy"><a href="/garage/privacy.html" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a></p>
+      <p class="foot__privacy"><a href="/privacy-policy" data-policy-link="privacy-policy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a><br><a href="/terms-and-conditions" data-policy-link="terms-and-conditions" data-en="Terms and Conditions" data-es="Términos y Condiciones">Terms and Conditions</a></p>
     </div>
   </div>
   <div class="wrap foot__legal">
@@ -876,6 +876,9 @@ var XPRT_CONFIG = {
     if (inlineLoaded) loadEmbed(inlineFrame, lang);
     var mEl = document.getElementById("requestModal");
     if (mEl && !mEl.hidden) loadEmbed(modalFrame, lang);
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try { localStorage.setItem("xprt_lang", lang); } catch (e) {}
     try {
       var url = new URL(window.location.href);

@@ -50,8 +50,8 @@ export const TEAM: TeamMember[] = [
     specialty: "Home, auto, renters and landlord coverage for Nevada families.",
     specialtyEs:
       "Cobertura de hogar, auto, inquilinos y propietarios de alquiler para familias de Nevada.",
-    phone: "+17253442211",
-    phoneDisplay: "(725) 344-2211",
+    phone: "+17027663394",
+    phoneDisplay: "(702) 766-3394",
     email: "sindy.vrivera@farmersagency.com",
     photo: sindyPhoto,
   },
@@ -64,8 +64,8 @@ export const TEAM: TeamMember[] = [
     specialty: "Bilingual producer guiding new clients through quotes and coverage.",
     specialtyEs:
       "Productora bilingüe que guía a nuevos clientes a través de cotizaciones y coberturas.",
-    phone: "+17253442211",
-    phoneDisplay: "(725) 344-2211",
+    phone: "+17027663394",
+    phoneDisplay: "(702) 766-3394",
     email: "mayelad.vrivera@farmersagency.com",
     photo: null,
   },
@@ -79,8 +79,8 @@ export const TEAM: TeamMember[] = [
       "Client service and DMV services — policy changes, certificates, claims, and registration support.",
     specialtyEs:
       "Servicio al cliente y servicios del DMV — cambios de póliza, certificados, reclamos y soporte de registro.",
-    phone: "+17253442211",
-    phoneDisplay: "(725) 344-2211",
+    phone: "+17027663394",
+    phoneDisplay: "(702) 766-3394",
     email: "yasmin.vrivera@farmersagency.com",
     photo: null,
   },

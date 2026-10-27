@@ -10,7 +10,7 @@ export const SITE = {
   url: SITE_URL,
   name: ORG_NAME,
   legalName: "XPRT Insurance — A Roni Rivers Agency",
-  phone: "+17253442211",
+  phone: "+17027663394",
   email: "roni@xprtinsurance.com",
   states: ["NV", "CO"],
   description:
@@ -27,7 +27,7 @@ export const SITE = {
       addressRegion: "NV",
       postalCode: "89169",
       addressCountry: "US",
-      telephone: "+17253442211",
+      telephone: "+17027663394",
     },
     {
       streetAddress: "1350 40th St",
