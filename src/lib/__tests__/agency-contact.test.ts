@@ -1,3 +1,4 @@
+/// <reference types="bun" />
 import { describe, expect, test } from 'bun:test';
 import { SITE } from '../seo';
 import { toLangPath } from '../i18n';
