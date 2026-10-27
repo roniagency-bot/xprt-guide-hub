@@ -1,3 +1,3 @@
-- [ ] Add exact bilingual Privacy Policy and Terms and Conditions pages with the existing language switch.
-- [ ] Add footer and existing policy-reference links, including owner-approved updates to static ACA and Medicare pages.
-- [ ] Replace the old phone number throughout the site and verify mobile/public access.
+- [x] Add exact bilingual Privacy Policy and Terms and Conditions pages with the existing language switch.
+- [x] Add footer and existing policy-reference links, including owner-approved updates to static ACA and Medicare pages.
+- [x] Replace the old phone number throughout the site and verify mobile/public access.
