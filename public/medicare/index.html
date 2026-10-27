@@ -879,6 +879,9 @@ var XPRT_CONFIG = {
     document.querySelectorAll("[data-policy-link]").forEach(function(a){
       a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
     });
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try { localStorage.setItem("xprt_lang", lang); } catch (e) {}
     try {
       var url = new URL(window.location.href);
