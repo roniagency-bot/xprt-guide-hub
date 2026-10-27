@@ -1,0 +1,246 @@
+{
+  "title": "Terms and Conditions",
+  "date": "Effective Date: October 26, 2026",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Welcome to the XPRT Insurance website. These Terms and Conditions (\"Terms\") govern your access to and use of our website, forms, text messaging program, and any related services (collectively, the \"Site\"). By visiting or using this Site, you agree to comply with and be bound by these Terms. If you do not agree, please refrain from using the Site."
+    },
+    {
+      "kind": "heading",
+      "text": "1. Use of the Site"
+    },
+    {
+      "kind": "paragraph",
+      "text": "You agree to use this Site only for lawful purposes. Specifically, you will not:"
+    },
+    {
+      "kind": "bullet",
+      "text": "Use the Site to post or transmit any unlawful, threatening, defamatory, or obscene material."
+    },
+    {
+      "kind": "bullet",
+      "text": "Attempt to hack, breach, or disrupt the security or integrity of the Site."
+    },
+    {
+      "kind": "bullet",
+      "text": "Use automated systems (bots, scrapers, etc.) to extract data or overload our infrastructure."
+    },
+    {
+      "kind": "bullet",
+      "text": "Misrepresent your identity or affiliation, or provide false information."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We reserve the right to deny or revoke access for any behavior we deem harmful, unlawful, or disruptive to the Site or its users."
+    },
+    {
+      "kind": "heading",
+      "text": "2. Insurance Quotes & Applications"
+    },
+    {
+      "kind": "paragraph",
+      "text": "All insurance quotes, rate calculators, and application tools provided are non-binding and for informational purposes only. Final pricing, coverage, and policy approval are subject to:"
+    },
+    {
+      "kind": "bullet",
+      "text": "Carrier underwriting guidelines,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Eligibility and application accuracy,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Final carrier approval."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We do not guarantee coverage or offer binding commitments through this Site. Coverage is not in effect until it is confirmed in writing by the insurance carrier."
+    },
+    {
+      "kind": "heading",
+      "text": "3. Insurance Disclaimer"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Not all products and carriers are available in all states. All coverage is subject to carrier underwriting and approval, and quotes are not binding. Policy terms, conditions, and exclusions apply."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Medicare: We do not offer every plan available in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options."
+    },
+    {
+      "kind": "heading",
+      "text": "4. SMS / Text Messaging Terms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "By providing your mobile number and checking the consent box on our forms, you agree to receive text messages from XPRT Insurance at the number you provided."
+    },
+    {
+      "kind": "bullet",
+      "text": "Message types: Quote follow-ups, policy and service updates, document requests, and appointment reminders. We send promotional messages only if you separately agree to receive them."
+    },
+    {
+      "kind": "bullet",
+      "text": "Message frequency varies."
+    },
+    {
+      "kind": "bullet",
+      "text": "Message and data rates may apply."
+    },
+    {
+      "kind": "bullet",
+      "text": "Opt out: Reply STOP to any message to stop receiving texts. You will receive one message confirming you have been unsubscribed."
+    },
+    {
+      "kind": "bullet",
+      "text": "Help: Reply HELP for help, or contact us at (702) 766-3394 or roni@xprtinsurance.com."
+    },
+    {
+      "kind": "bullet",
+      "text": "Consent is not a condition of purchase. You do not have to agree to receive text messages to buy any product or service from us."
+    },
+    {
+      "kind": "bullet",
+      "text": "Mobile carriers are not liable for delayed or undelivered messages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For details on how we handle your information, including your mobile number, please see our Privacy Policy."
+    },
+    {
+      "kind": "heading",
+      "text": "5. Intellectual Property Rights"
+    },
+    {
+      "kind": "paragraph",
+      "text": "All content on the Site, including text, graphics, branding, logos, icons, and code, is owned by or licensed to XPRT Insurance. You may not:"
+    },
+    {
+      "kind": "bullet",
+      "text": "Reproduce, distribute, or use any content without written consent,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Modify or reverse-engineer any feature of this Site."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All rights not expressly granted are reserved."
+    },
+    {
+      "kind": "heading",
+      "text": "6. Disclaimer of Warranties"
+    },
+    {
+      "kind": "paragraph",
+      "text": "This Site is provided \"as is\" and \"as available.\" While we strive for accuracy, we do not guarantee:"
+    },
+    {
+      "kind": "bullet",
+      "text": "The completeness or reliability of content,"
+    },
+    {
+      "kind": "bullet",
+      "text": "That the Site will be uninterrupted or error-free,"
+    },
+    {
+      "kind": "bullet",
+      "text": "That defects will be corrected."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use the Site at your own risk."
+    },
+    {
+      "kind": "heading",
+      "text": "7. Limitation of Liability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To the fullest extent permitted by law, XPRT Insurance will not be liable for:"
+    },
+    {
+      "kind": "bullet",
+      "text": "Any direct, indirect, incidental, or consequential damages,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Any loss resulting from use or inability to use the Site,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Any viruses or harmful components encountered while browsing."
+    },
+    {
+      "kind": "heading",
+      "text": "8. Third-Party Websites"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Site may contain links to external websites for your convenience. XPRT Insurance is not responsible for:"
+    },
+    {
+      "kind": "bullet",
+      "text": "The content, terms, or privacy practices of these sites,"
+    },
+    {
+      "kind": "bullet",
+      "text": "Any loss or damage caused by use of such third-party resources."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use them at your discretion."
+    },
+    {
+      "kind": "heading",
+      "text": "9. Modifications to These Terms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We may revise these Terms at any time. Updated versions will be posted on this page with a new \"Effective Date\" and take effect immediately. Continued use of the Site constitutes your acceptance of the revised Terms."
+    },
+    {
+      "kind": "heading",
+      "text": "10. Governing Law & Jurisdiction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These Terms are governed by the laws of the State of Nevada, without regard to its conflict of law principles. All disputes shall be resolved exclusively in the courts of Clark County, Nevada."
+    },
+    {
+      "kind": "heading",
+      "text": "11. Contact Us"
+    },
+    {
+      "kind": "paragraph",
+      "text": "If you have questions about these Terms or any concerns regarding your experience on our Site, please reach out:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "XPRT Insurance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "XPRT Insurance and DMV Consulting, a Roni Rivers Farmers Insurance Agency"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2525 S Bruce St, Suite 8"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Las Vegas, Nevada 89169"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Phone: (702) 766-3394"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Email: roni@xprtinsurance.com"
+    }
+  ]
+}

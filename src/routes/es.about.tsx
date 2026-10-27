@@ -222,7 +222,7 @@ function AboutEs() {
   );
 }
 
-/** +17253442211 → (725) 344-2211 */
+/** +17027663394 → (702) 766-3394 */
 function formatPhone(e164: string): string {
   const digits = e164.replace(/\D/g, "").replace(/^1/, "");
   if (digits.length !== 10) return e164;

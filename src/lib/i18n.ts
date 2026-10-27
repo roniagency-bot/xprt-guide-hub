@@ -24,6 +24,8 @@ const ES_AVAILABLE_EXACT = new Set<string>([
   "/about",
   "/contact",
   "/book",
+  "/privacy-policy",
+  "/terms-and-conditions",
   "/faq",
   "/faq/homeowners",
   "/faq/bonds",
@@ -288,6 +290,8 @@ export const UI = {
   footerAgency: { en: "Agency", es: "Agencia" },
   footerOffices: { en: "Offices", es: "Oficinas" },
   footerContact: { en: "Contact", es: "Contacto" },
+  privacyPolicy: { en: "Privacy Policy", es: "Política de Privacidad" },
+  termsAndConditions: { en: "Terms and Conditions", es: "Términos y Condiciones" },
   footerRights: { en: "All rights reserved.", es: "Todos los derechos reservados." },
   footerDisclaimer: {
     en: "Licensed insurance producer · NV DOI #3762886 · CO DOI #759040 · Educational content, not legal advice.",

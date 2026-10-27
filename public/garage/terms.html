@@ -102,8 +102,8 @@ a:hover{color:var(--gold-dark)}
      data-es="Usted acepta que la información que envía es exacta y que está autorizado a enviarla en nombre del negocio indicado. Las decisiones de seguro y fianza se toman con base en lo que usted nos informa. La información incompleta o inexacta puede afectar la elegibilidad, el precio y si un reclamo se paga.">You agree that the information you submit is accurate and that you are authorized to submit it for the business named. Insurance and bond decisions are made based on what you tell us. Incomplete or inaccurate information can affect eligibility, pricing, and whether a claim is paid.</p>
 
   <h2 data-en="6. Contact permission" data-es="6. Permiso de contacto">6. Contact permission</h2>
-  <p data-en="By submitting a form you agree we may contact you by phone, text message or email about your request. Message and data rates may apply; reply STOP to end text messages. See our &lt;a href=&quot;privacy.html&quot;&gt;Privacy Policy&lt;/a&gt; for the details."
-     data-es="Al enviar un formulario usted acepta que podemos comunicarnos con usted por teléfono, mensaje de texto o correo electrónico sobre su solicitud. Pueden aplicar tarifas de mensajes y datos; responda STOP para terminar los mensajes de texto. Consulte nuestra &lt;a href=&quot;privacy.html&quot;&gt;Política de Privacidad&lt;/a&gt; para más detalles.">By submitting a form you agree we may contact you by phone, text message or email about your request. Message and data rates may apply; reply STOP to end text messages. See our <a href="privacy.html">Privacy Policy</a> for the details.</p>
+  <p data-en="By submitting a form you agree we may contact you by phone, text message or email about your request. Message and data rates may apply; reply STOP to end text messages. See our &lt;a href=&quot;/privacy-policy&quot; data-policy-link=&quot;privacy-policy&quot;&gt;Privacy Policy&lt;/a&gt; for the details."
+     data-es="Al enviar un formulario usted acepta que podemos comunicarnos con usted por teléfono, mensaje de texto o correo electrónico sobre su solicitud. Pueden aplicar tarifas de mensajes y datos; responda STOP para terminar los mensajes de texto. Consulte nuestra &lt;a href=&quot;/es/privacy-policy&quot; data-policy-link=&quot;privacy-policy&quot;&gt;Política de Privacidad&lt;/a&gt; para más detalles.">By submitting a form you agree we may contact you by phone, text message or email about your request. Message and data rates may apply; reply STOP to end text messages. See our <a href="/privacy-policy" data-policy-link="privacy-policy">Privacy Policy</a> for the details.</p>
 
   <h2 data-en="7. Links to other sites" data-es="7. Enlaces a otros sitios">7. Links to other sites</h2>
   <p data-en="These pages link to other sites, including our online surety bond quoting portal, which is operated by a third-party provider under its own terms. We do not control those sites and are not responsible for their content or their handling of your information."
@@ -135,7 +135,8 @@ a:hover{color:var(--gold-dark)}
 <footer class="footer"><div class="wrap">
   <p class="links">
     <a href="index.html" data-en="Garage Coverage" data-es="Cobertura de Garage">Garage Coverage</a>
-    <a href="privacy.html" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a>
+    <a href="/privacy-policy" data-policy-link="privacy-policy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a>
+    <a href="/terms-and-conditions" data-policy-link="terms-and-conditions" data-en="Terms and Conditions" data-es="Términos y Condiciones">Terms and Conditions</a>
     <a href="https://www.xprtinsurance.com" rel="noopener">xprtinsurance.com</a>
   </p>
   <p>XPRT Insurance LLC &nbsp;·&nbsp; <a href="tel:+17027663394">702-766-3394</a></p>
@@ -154,6 +155,9 @@ a:hover{color:var(--gold-dark)}
     }
     var b=document.querySelectorAll("[data-setlang]");
     for(var k=0;k<b.length;k++)b[k].setAttribute("aria-pressed",b[k].getAttribute("data-setlang")===lang?"true":"false");
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try{localStorage.setItem("xprt_lang",lang);}catch(e){}
     var u=new URL(location.href);
     if(lang==="es"){u.searchParams.set("lang","es");}else{u.searchParams.delete("lang");}

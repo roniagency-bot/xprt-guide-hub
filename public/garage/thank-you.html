@@ -107,6 +107,7 @@ hr.rule{height:2px;width:180px;border:0;margin:26px auto;background:linear-gradi
 
 <footer class="footer">
   <div class="wrap">
+    <p><a href="/privacy-policy" data-policy-link="privacy-policy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a> · <a href="/terms-and-conditions" data-policy-link="terms-and-conditions" data-en="Terms and Conditions" data-es="Términos y Condiciones">Terms and Conditions</a></p>
     <p class="name">XPRT Insurance LLC</p>
     <p class="sub">A Roni Rivers Agency</p>
     <address>
@@ -131,6 +132,9 @@ hr.rule{height:2px;width:180px;border:0;margin:26px auto;background:linear-gradi
     var b=document.querySelectorAll("[data-setlang]");
     for(var k=0;k<b.length;k++) b[k].setAttribute("aria-pressed", b[k].getAttribute("data-setlang")===lang?"true":"false");
     document.title=META[lang].t;
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try{localStorage.setItem("xprt_lang",lang);}catch(e){}
     var links=document.querySelectorAll('a[href^="index.html"]');
     for(var j=0;j<links.length;j++) links[j].setAttribute("href", lang==="es"?"index.html?lang=es":"index.html");

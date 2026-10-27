@@ -1107,8 +1107,8 @@ body.panel-open{overflow:hidden}
           <li><a href="https://www.xprtinsurance.com/services/dealership" rel="noopener" data-en="Dealership &amp; Garage Insurance" data-es="Seguro para Concesionarios y Talleres">Dealership &amp; Garage Insurance</a></li>
           <li><a href="https://www.xprtinsurance.com/bonds/auto-dealer-bond" rel="noopener" data-en="Nevada Auto Dealer Bonds" data-es="Fianzas para Concesionarios de Nevada">Nevada Auto Dealer Bonds</a></li>
           <li><a href="https://www.xprtinsurance.com" rel="noopener" data-en="Main XPRT Insurance Website" data-es="Sitio Web Principal de XPRT Insurance">Main XPRT Insurance Website</a></li>
-          <li><a href="privacy.html" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a></li>
-          <li><a href="terms.html" data-en="Terms &amp; Legal Disclaimer" data-es="Términos y Aviso Legal">Terms &amp; Legal Disclaimer</a></li>
+          <li><a href="/privacy-policy" data-policy-link="privacy-policy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a></li>
+          <li><a href="/terms-and-conditions" data-policy-link="terms-and-conditions" data-en="Terms and Conditions" data-es="Términos y Condiciones">Terms and Conditions</a></li>
           <li><a href="#top" data-open-form data-en="Request a Free Review" data-es="Solicite una Revisión Gratuita">Request a Free Review</a></li>
         </ul>
       </div>
@@ -1403,6 +1403,9 @@ var XPRT_CONFIG = {
 
     var mEl = document.getElementById("requestModal");
     if (mEl && !mEl.hidden && typeof loadEmbed === "function") loadEmbed(lang);
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try { localStorage.setItem("xprt_lang", lang); } catch (e) {}
     var url = new URL(window.location.href);
     if (lang === "es") { url.searchParams.set("lang", "es"); } else { url.searchParams.delete("lang"); }

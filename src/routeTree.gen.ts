@@ -19,7 +19,9 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as GarageRouteImport } from './routes/garage'
 import { Route as MedicareRouteImport } from './routes/medicare'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as UnsubscribeRouteImport } from './routes/unsubscribe'
 import { Route as BondsAutoDealerBondRouteImport } from './routes/bonds.auto-dealer-bond'
 import { Route as BusinessInsuranceBondsRouteImport } from './routes/business-insurance.bonds'
@@ -29,6 +31,8 @@ import { Route as EsAboutRouteImport } from './routes/es.about'
 import { Route as EsBondsRouteImport } from './routes/es.bonds'
 import { Route as EsBookRouteImport } from './routes/es.book'
 import { Route as EsContactRouteImport } from './routes/es.contact'
+import { Route as EsPrivacyPolicyRouteImport } from './routes/es.privacy-policy'
+import { Route as EsTermsAndConditionsRouteImport } from './routes/es.terms-and-conditions'
 import { Route as FaqIndexRouteImport } from './routes/faq.index'
 import { Route as FaqSlugRouteImport } from './routes/faq.$slug'
 import { Route as OffersSlugRouteImport } from './routes/offers.$slug'
@@ -115,9 +119,19 @@ const MedicareRoute = MedicareRouteImport.update({
   path: '/medicare',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
   getParentRoute: () => rootRouteImport,
 } as any)
 const UnsubscribeRoute = UnsubscribeRouteImport.update({
@@ -163,6 +177,16 @@ const EsBookRoute = EsBookRouteImport.update({
 const EsContactRoute = EsContactRouteImport.update({
   id: '/es/contact',
   path: '/es/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsPrivacyPolicyRoute = EsPrivacyPolicyRouteImport.update({
+  id: '/es/privacy-policy',
+  path: '/es/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsTermsAndConditionsRoute = EsTermsAndConditionsRouteImport.update({
+  id: '/es/terms-and-conditions',
+  path: '/es/terms-and-conditions',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaqIndexRoute = FaqIndexRouteImport.update({
@@ -360,7 +384,9 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRouteWithChildren
   '/garage': typeof GarageRoute
   '/medicare': typeof MedicareRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/bonds/auto-dealer-bond': typeof BondsAutoDealerBondRoute
   '/business-insurance/bonds': typeof BusinessInsuranceBondsRoute
@@ -369,6 +395,8 @@ export interface FileRoutesByFullPath {
   '/es/bonds': typeof EsBondsRoute
   '/es/book': typeof EsBookRoute
   '/es/contact': typeof EsContactRoute
+  '/es/privacy-policy': typeof EsPrivacyPolicyRoute
+  '/es/terms-and-conditions': typeof EsTermsAndConditionsRoute
   '/faq/$slug': typeof FaqSlugRoute
   '/offers/$slug': typeof OffersSlugRoute
   '/personal/auto-insurance': typeof PersonalAutoInsuranceRoute
@@ -416,7 +444,9 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/garage': typeof GarageRoute
   '/medicare': typeof MedicareRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/bonds/auto-dealer-bond': typeof BondsAutoDealerBondRoute
   '/business-insurance/bonds': typeof BusinessInsuranceBondsRoute
@@ -425,6 +455,8 @@ export interface FileRoutesByTo {
   '/es/bonds': typeof EsBondsRoute
   '/es/book': typeof EsBookRoute
   '/es/contact': typeof EsContactRoute
+  '/es/privacy-policy': typeof EsPrivacyPolicyRoute
+  '/es/terms-and-conditions': typeof EsTermsAndConditionsRoute
   '/faq/$slug': typeof FaqSlugRoute
   '/offers/$slug': typeof OffersSlugRoute
   '/personal/auto-insurance': typeof PersonalAutoInsuranceRoute
@@ -474,7 +506,9 @@ export interface FileRoutesById {
   '/faq': typeof FaqRouteWithChildren
   '/garage': typeof GarageRoute
   '/medicare': typeof MedicareRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/bonds/auto-dealer-bond': typeof BondsAutoDealerBondRoute
   '/business-insurance/bonds': typeof BusinessInsuranceBondsRoute
@@ -483,6 +517,8 @@ export interface FileRoutesById {
   '/es/bonds': typeof EsBondsRoute
   '/es/book': typeof EsBookRoute
   '/es/contact': typeof EsContactRoute
+  '/es/privacy-policy': typeof EsPrivacyPolicyRoute
+  '/es/terms-and-conditions': typeof EsTermsAndConditionsRoute
   '/faq/$slug': typeof FaqSlugRoute
   '/offers/$slug': typeof OffersSlugRoute
   '/personal/auto-insurance': typeof PersonalAutoInsuranceRoute
@@ -533,7 +569,9 @@ export interface FileRouteTypes {
     | '/faq'
     | '/garage'
     | '/medicare'
+    | '/privacy-policy'
     | '/sitemap.xml'
+    | '/terms-and-conditions'
     | '/unsubscribe'
     | '/bonds/auto-dealer-bond'
     | '/business-insurance/bonds'
@@ -542,6 +580,8 @@ export interface FileRouteTypes {
     | '/es/bonds'
     | '/es/book'
     | '/es/contact'
+    | '/es/privacy-policy'
+    | '/es/terms-and-conditions'
     | '/faq/$slug'
     | '/offers/$slug'
     | '/personal/auto-insurance'
@@ -589,7 +629,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/garage'
     | '/medicare'
+    | '/privacy-policy'
     | '/sitemap.xml'
+    | '/terms-and-conditions'
     | '/unsubscribe'
     | '/bonds/auto-dealer-bond'
     | '/business-insurance/bonds'
@@ -598,6 +640,8 @@ export interface FileRouteTypes {
     | '/es/bonds'
     | '/es/book'
     | '/es/contact'
+    | '/es/privacy-policy'
+    | '/es/terms-and-conditions'
     | '/faq/$slug'
     | '/offers/$slug'
     | '/personal/auto-insurance'
@@ -646,7 +690,9 @@ export interface FileRouteTypes {
     | '/faq'
     | '/garage'
     | '/medicare'
+    | '/privacy-policy'
     | '/sitemap.xml'
+    | '/terms-and-conditions'
     | '/unsubscribe'
     | '/bonds/auto-dealer-bond'
     | '/business-insurance/bonds'
@@ -655,6 +701,8 @@ export interface FileRouteTypes {
     | '/es/bonds'
     | '/es/book'
     | '/es/contact'
+    | '/es/privacy-policy'
+    | '/es/terms-and-conditions'
     | '/faq/$slug'
     | '/offers/$slug'
     | '/personal/auto-insurance'
@@ -704,7 +752,9 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRouteWithChildren
   GarageRoute: typeof GarageRoute
   MedicareRoute: typeof MedicareRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   UnsubscribeRoute: typeof UnsubscribeRoute
   BusinessInsuranceBondsRoute: typeof BusinessInsuranceBondsRoute
   EmailUnsubscribeRoute: typeof EmailUnsubscribeRoute
@@ -712,6 +762,8 @@ export interface RootRouteChildren {
   EsBondsRoute: typeof EsBondsRoute
   EsBookRoute: typeof EsBookRoute
   EsContactRoute: typeof EsContactRoute
+  EsPrivacyPolicyRoute: typeof EsPrivacyPolicyRoute
+  EsTermsAndConditionsRoute: typeof EsTermsAndConditionsRoute
   OffersSlugRoute: typeof OffersSlugRoute
   PersonalAutoInsuranceRoute: typeof PersonalAutoInsuranceRoute
   PersonalHomeownersInsuranceRoute: typeof PersonalHomeownersInsuranceRoute
@@ -813,11 +865,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MedicareRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/unsubscribe': {
@@ -881,6 +947,20 @@ declare module '@tanstack/react-router' {
       path: '/es/contact'
       fullPath: '/es/contact'
       preLoaderRoute: typeof EsContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/privacy-policy': {
+      id: '/es/privacy-policy'
+      path: '/es/privacy-policy'
+      fullPath: '/es/privacy-policy'
+      preLoaderRoute: typeof EsPrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/terms-and-conditions': {
+      id: '/es/terms-and-conditions'
+      path: '/es/terms-and-conditions'
+      fullPath: '/es/terms-and-conditions'
+      preLoaderRoute: typeof EsTermsAndConditionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faq/': {
@@ -1187,7 +1267,9 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRouteWithChildren,
   GarageRoute: GarageRoute,
   MedicareRoute: MedicareRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
   UnsubscribeRoute: UnsubscribeRoute,
   BusinessInsuranceBondsRoute: BusinessInsuranceBondsRoute,
   EmailUnsubscribeRoute: EmailUnsubscribeRoute,
@@ -1195,6 +1277,8 @@ const rootRouteChildren: RootRouteChildren = {
   EsBondsRoute: EsBondsRoute,
   EsBookRoute: EsBookRoute,
   EsContactRoute: EsContactRoute,
+  EsPrivacyPolicyRoute: EsPrivacyPolicyRoute,
+  EsTermsAndConditionsRoute: EsTermsAndConditionsRoute,
   OffersSlugRoute: OffersSlugRoute,
   PersonalAutoInsuranceRoute: PersonalAutoInsuranceRoute,
   PersonalHomeownersInsuranceRoute: PersonalHomeownersInsuranceRoute,

@@ -177,7 +177,8 @@ a:hover{color:var(--gold-dark)}
 <footer class="footer"><div class="wrap">
   <p class="links">
     <a href="index.html" data-en="Garage Coverage" data-es="Cobertura de Garage">Garage Coverage</a>
-    <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+    <a href="/privacy-policy" data-policy-link="privacy-policy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a>
+    <a href="/terms-and-conditions" data-policy-link="terms-and-conditions" data-en="Terms and Conditions" data-es="Términos y Condiciones">Terms and Conditions</a>
     <a href="https://www.xprtinsurance.com" rel="noopener">xprtinsurance.com</a>
   </p>
   <p>XPRT Insurance LLC &nbsp;·&nbsp; <a href="tel:+17027663394">702-766-3394</a></p>
@@ -196,6 +197,9 @@ a:hover{color:var(--gold-dark)}
     }
     var b=document.querySelectorAll("[data-setlang]");
     for(var k=0;k<b.length;k++)b[k].setAttribute("aria-pressed",b[k].getAttribute("data-setlang")===lang?"true":"false");
+    document.querySelectorAll("[data-policy-link]").forEach(function(a){
+      a.href = (lang === "es" ? "/es/" : "/") + a.getAttribute("data-policy-link");
+    });
     try{localStorage.setItem("xprt_lang",lang);}catch(e){}
     var u=new URL(location.href);
     if(lang==="es"){u.searchParams.set("lang","es");}else{u.searchParams.delete("lang");}

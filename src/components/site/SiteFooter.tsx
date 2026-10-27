@@ -87,7 +87,7 @@ export function SiteFooter() {
               <p className="font-semibold text-primary-foreground">Las Vegas, NV</p>
               <p className="mt-1">2525 S Bruce St</p>
               <p>Las Vegas, NV 89169</p>
-              <a href="tel:+17253442211" className="mt-1 inline-block text-gold hover:underline">(725) 344-2211</a>
+              <a href="tel:+17027663394" className="mt-1 inline-block text-gold hover:underline">(702) 766-3394</a>
             </div>
             <div>
               <p className="font-semibold text-primary-foreground">Denver, CO</p>
@@ -96,6 +96,7 @@ export function SiteFooter() {
               <a href="tel:+17027663394" className="mt-1 inline-block text-gold hover:underline">(702) 766-3394</a>
             </div>
           </address>
+          <a href="mailto:roni@xprtinsurance.com" className="mt-4 inline-block break-all text-sm text-gold hover:underline">roni@xprtinsurance.com</a>
         </div>
       </div>
       <div className="border-t border-primary-foreground/10">
@@ -103,6 +104,10 @@ export function SiteFooter() {
           <p>© {new Date().getFullYear()} XPRT Insurance. {UI.footerRights[lang]}</p>
           <p>{UI.footerDisclaimer[lang]}</p>
         </div>
+        <nav aria-label={lang === "es" ? "Políticas" : "Policies"} className="container-prose flex flex-wrap gap-x-6 gap-y-3 pb-6 text-xs text-primary-foreground/70">
+          <Link to={lang === "es" ? "/es/privacy-policy" : "/privacy-policy"} className="hover:text-gold">{UI.privacyPolicy[lang]}</Link>
+          <Link to={lang === "es" ? "/es/terms-and-conditions" : "/terms-and-conditions"} className="hover:text-gold">{UI.termsAndConditions[lang]}</Link>
+        </nav>
       </div>
     </footer>
   );
