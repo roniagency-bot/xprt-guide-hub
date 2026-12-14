@@ -1,3 +1,5 @@
 - [x] Add exact bilingual Privacy Policy and Terms and Conditions pages with the existing language switch.
 - [x] Add footer and existing policy-reference links, including owner-approved updates to static ACA and Medicare pages.
 - [x] Replace the old phone number throughout the site and verify mobile/public access.
+- [x] Restrict the four selected public-content policies to published rows without hiding existing content.
+- [x] Update the selected critical dependency finding and verify the fix.

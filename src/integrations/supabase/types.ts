@@ -175,6 +175,7 @@ export type Database = {
           description_en: string | null
           display_order: number
           id: string
+          is_published: boolean
           name_en: string
           name_es: string | null
           service_category_id: string | null
@@ -187,6 +188,7 @@ export type Database = {
           description_en?: string | null
           display_order?: number
           id?: string
+          is_published?: boolean
           name_en: string
           name_es?: string | null
           service_category_id?: string | null
@@ -198,6 +200,7 @@ export type Database = {
           description_en?: string | null
           display_order?: number
           id?: string
+          is_published?: boolean
           name_en?: string
           name_es?: string | null
           service_category_id?: string | null
@@ -319,6 +322,7 @@ export type Database = {
           description: string | null
           href: string
           id: string
+          is_published: boolean
           key: string
           label_en: string
           label_es: string | null
@@ -329,6 +333,7 @@ export type Database = {
           description?: string | null
           href: string
           id?: string
+          is_published?: boolean
           key: string
           label_en: string
           label_es?: string | null
@@ -338,6 +343,7 @@ export type Database = {
           description?: string | null
           href?: string
           id?: string
+          is_published?: boolean
           key?: string
           label_en?: string
           label_es?: string | null
@@ -573,6 +579,7 @@ export type Database = {
           description_es: string | null
           display_order: number
           id: string
+          is_published: boolean
           line: Database["public"]["Enums"]["line_of_business"]
           meta_description: string | null
           meta_title: string | null
@@ -591,6 +598,7 @@ export type Database = {
           description_es?: string | null
           display_order?: number
           id?: string
+          is_published?: boolean
           line: Database["public"]["Enums"]["line_of_business"]
           meta_description?: string | null
           meta_title?: string | null
@@ -608,6 +616,7 @@ export type Database = {
           description_es?: string | null
           display_order?: number
           id?: string
+          is_published?: boolean
           line?: Database["public"]["Enums"]["line_of_business"]
           meta_description?: string | null
           meta_title?: string | null
@@ -708,6 +717,7 @@ export type Database = {
           body_es: string | null
           created_at: string
           id: string
+          is_published: boolean
           source_url: string | null
           state: Database["public"]["Enums"]["us_state"]
           topic: string
@@ -719,6 +729,7 @@ export type Database = {
           body_es?: string | null
           created_at?: string
           id?: string
+          is_published?: boolean
           source_url?: string | null
           state: Database["public"]["Enums"]["us_state"]
           topic: string
@@ -729,6 +740,7 @@ export type Database = {
           body_es?: string | null
           created_at?: string
           id?: string
+          is_published?: boolean
           source_url?: string | null
           state?: Database["public"]["Enums"]["us_state"]
           topic?: string
