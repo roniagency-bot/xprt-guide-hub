@@ -16,11 +16,11 @@ import posterImage from "@/assets/homeowners-flythrough-poster.jpg";
 // element's inline display is toggled here and always restored on unmount;
 // SiteHeader.tsx is not modified).
 //
-// Frames live in /public/frames/homeowners-flythrough/{desktop,mobile}/ as
+// Frames live in /public/frames/homeowners-flythrough-v2/{desktop,mobile}/ as
 // frame-0001.webp ... frame-0300.webp (desktop 1920w, mobile 960w).
 
 const FRAME_COUNT = 300;
-const FRAME_BASE_PATH = "/frames/homeowners-flythrough";
+const FRAME_BASE_PATH = "/frames/homeowners-flythrough-v2";
 const frameSrc = (index: number, mobile: boolean) =>
   `${FRAME_BASE_PATH}/${mobile ? "mobile" : "desktop"}/frame-${String(index + 1).padStart(4, "0")}.webp`;
 
