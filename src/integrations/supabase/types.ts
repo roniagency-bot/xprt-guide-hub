@@ -23,6 +23,7 @@ export type Database = {
           reviewed_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -53,6 +54,7 @@ export type Database = {
           slug: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           click_count?: number
           created_at?: string
@@ -88,6 +90,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -120,6 +123,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -148,6 +152,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -176,6 +181,7 @@ export type Database = {
           service_page_id: string | null
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description_en?: string | null
@@ -238,6 +244,7 @@ export type Database = {
           updated_at: string
           view_count: number
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           created_at?: string
@@ -316,6 +323,7 @@ export type Database = {
           label_en: string
           label_es: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -347,6 +355,7 @@ export type Database = {
           slug: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event: string
@@ -392,6 +401,7 @@ export type Database = {
           title_es: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           asset_url?: string | null
           bullets_en?: string[]
@@ -467,6 +477,7 @@ export type Database = {
           source_path: string | null
           state: Database["public"]["Enums"]["us_state"] | null
         }
+        ComputedFields: never
         Insert: {
           category_tag?: string | null
           consent?: boolean
@@ -505,7 +516,7 @@ export type Database = {
       }
       quiz_submissions: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           category_tag: string | null
           consent: boolean
           created_at: string
@@ -520,8 +531,9 @@ export type Database = {
           source_path: string | null
           state: string | null
         }
+        ComputedFields: never
         Insert: {
-          answers?: Json
+          answers?: NonNullable<Json>
           category_tag?: string | null
           consent?: boolean
           created_at?: string
@@ -537,7 +549,7 @@ export type Database = {
           state?: string | null
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           category_tag?: string | null
           consent?: boolean
           created_at?: string
@@ -572,6 +584,7 @@ export type Database = {
           tagline_es: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description_en?: string | null
@@ -632,6 +645,7 @@ export type Database = {
           what_it_covers_en: string | null
           who_its_for_en: string | null
         }
+        ComputedFields: never
         Insert: {
           body_en?: string | null
           body_es?: string | null
@@ -699,6 +713,7 @@ export type Database = {
           topic: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body_en: string
           body_es?: string | null
@@ -729,6 +744,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -752,6 +768,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -775,7 +792,10 @@ export type Database = {
         Args: { message_id: number; queue_name: string }
         Returns: boolean
       }
-      email_queue_dispatch: { Args: never; Returns: undefined }
+      email_queue_dispatch: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       enqueue_email: {
         Args: { payload: Json; queue_name: string }
         Returns: number
